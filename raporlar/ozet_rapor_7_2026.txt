@@ -1,0 +1,39 @@
+
+══════════════════════════════════════════════════════════════════════
+           İZMİR MEZE DÜKKANI - STOK YÖNETİMİ RAPORU                  
+                    Temmuz 2026                                    
+══════════════════════════════════════════════════════════════════════
+
+📊 GENEL ÖZET
+────────────────────────────────────────────────────────────
+• Toplam Ürün Sayısı: 15
+• Tahmini Toplam Aylık Satış: 26,828 birim
+• Toplam Sipariş Miktarı: 33,340 birim
+• Tahmini Fire: 651.2 birim
+
+🔥 EN ÇOK SATILAN 5 ÜRÜN
+────────────────────────────────────────────────────────────
+  Cacık: 2,957 kg
+  Haydari: 2,644 kg
+  Patlıcan Salatası: 2,476 kg
+  Yaprak Sarma: 2,402 porsiyon
+  Piyaz: 2,054 kg
+
+⚠️ KRİTİK ÜRÜNLER (Raf Ömrü ≤ 3 Gün)
+────────────────────────────────────────────────────────────
+  • Cacık (2 gün) - Günlük
+  • Patlıcan Salatası (3 gün) - 2 günde bir
+  • Piyaz (2 gün) - Günlük
+  • Şakşuka (3 gün) - 2 günde bir
+  • Kısır (3 gün) - 2 günde bir
+  • Zeytinyağlı Enginar (3 gün) - 2 günde bir
+
+📦 SİPARİŞ SIKLIĞI ÖZETİ
+────────────────────────────────────────────────────────────
+  • 2 günde bir: 8 ürün
+  • 3 günde bir: 4 ürün
+  • Günlük: 2 ürün
+  • Haftada 2 kez (4 günde bir): 1 ürün
+
+══════════════════════════════════════════════════════════════════════
+Rapor Tarihi: 19.04.2026 13:42
